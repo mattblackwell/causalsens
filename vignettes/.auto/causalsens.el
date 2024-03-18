@@ -1,0 +1,33 @@
+(TeX-add-style-hook
+ "causalsens"
+ (lambda ()
+   (LaTeX-add-bibitems
+    "Rubin78"
+    "HoImaKin06"
+    "RobHerBru00"
+    "LauSigRov07"
+    "Robins99"
+    "Dawid79"
+    "BruHerHan04"
+    "Imbens03"
+    "Blackwell13"
+    "HecIchSmi98"
+    "LaLonde86"
+    "BoyEpsMar10"
+    "RosRub83"
+    "CorHaeHam59"
+    "Rosenbaum02"
+    "Keele10"
+    "AnsIyeSim99"
+    "AnsIyeSim94"
+    "Brooks06"
+    "FinGee98"
+    "ImaKeeYam10"
+    "ImaKeeTin11"
+    "MebPoa13"
+    "Manski90"
+    "GlyQui11"
+    "Blackwell13c"
+    "Blackwell13b"))
+ :bibtex)
+
