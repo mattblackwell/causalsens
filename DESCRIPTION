@@ -11,7 +11,7 @@ Description: The causalsens package provides functions to perform sensitivity an
 License: GPL (>= 2)
 URL: https://www.mattblackwell.org/software/causalsens/
 VignetteBuilder: knitr
-Suggests: knitr
+Suggests: rmarkdown, knitr
 Encoding: UTF-8
 Collate:
     'causalsens.R'
