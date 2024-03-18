@@ -1,0 +1,13 @@
+README\.md
+^README\.Rmd$
+\.git
+\.gitignore
+\.DS_Store
+\.\.Rcheck
+^.*\.Rproj$
+^\.Rproj\.user$
+^vignettes/\.auto/
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^\.github$
