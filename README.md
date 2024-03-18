@@ -1,7 +1,7 @@
  <!-- badges: start -->
   [![R build status](https://github.com/mattblackwell/causalsens/workflows/R-CMD-check/badge.svg)](https://github.com/mattblackwell/causalsens/actions)
   [![CRAN
-version](http://www.r-pkg.org/badges/version/causalsens](https://cran.r-project.org/package=causalsens)
+version](http://www.r-pkg.org/badges/version/causalsens)](https://cran.r-project.org/package=causalsens)
   <!-- badges: end -->
 
 
