@@ -35,17 +35,17 @@
 %\VignetteDepends{}
 %\VignetteKeyWords{}
 %\VignettePackage{causalsens}
-%\VignetteEngine{knitr}
+%\VignetteEngine{knitr::knitr}
 
 %% Name, Title, Affiliation, Contact. Change as needed.
-\def\myaffiliation{University of Rochester}
+\def\myaffiliation{Harvard University}
 \def\myauthor{ %
 Matthew Blackwell
 }
 \def\mylongauthor{
-Matthew Blackwell\thanks{Department of Political Science,
-    University of Rochester. web:
-    \mbox{\url{http://www.mattblackwell.org}} email: \mbox{\texttt{\href{mailto:m.blackwell@rochester.edu}{m.blackwell@rochester.edu}}}}
+Matthew Blackwell\thanks{Department of Government,
+    Harvard University. web:
+    \mbox{\url{http://www.mattblackwell.org}} email: \mbox{\texttt{\href{mailto:mblackwell@gov.harvard.edu}{mblackwell@gov.harvard.edu}}}}
 }
 \def\mytitle{causalsens: Sensitivity Analysis for Causal Effects}
 \def\mykeywords{Matthew Blackwell, Political Science}
@@ -326,7 +326,7 @@ Once we have run the sensitivity analysis, we can plot the results to
 get a sense of the sensitivity of our estimates, which we plot in
 Figure~\ref{fig:sensplot}. 
 
-<<sensplot,echo=2:3,eval=FALSE>>=
+<<sensplot,echo=TRUE,eval=FALSE>>=
 par(mfrow=c(1,2))
 plot(ll.sens, type = "raw", bty = "n")
 plot(ll.sens, type = "r.squared", bty = "n")
