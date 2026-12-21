@@ -175,7 +175,7 @@ causalsens <- function(model.y, model.t, cov.form, confound = one.sided,
                        offset = model.y$offset[treat == 0])
       s.rss <- sum(w * s.out$residuals ^ 2)
       r.rss <- sum(w[treat == 0] * r.out$residuals ^ 2)
-      vt <- sum(w * (treat - mean(treat)) ^ 2) / (N - 1)
+      vt <- sum(w * (treat - weighted.mean(treat, w)) ^ 2) / (length(treat) - 1)
     }
     s.sigma2 <- s.rss / s.out$df.residual
     r.sigma2 <- r.rss / r.out$df.residual
